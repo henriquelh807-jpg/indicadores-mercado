@@ -1,0 +1,70 @@
+{
+  "atualizado_em": "22/12/2026 10:13:26",
+  "indicadores": [
+    {
+      "indicador": "ptax",
+      "valor": 5.6759,
+      "data": "21/12/2026",
+      "periodo": "21/12/2026",
+      "valor_anterior": 5.6807,
+      "data_anterior": "18/12/2026",
+      "variacao": -0.0048,
+      "variacao_pct": -0.0845,
+      "unidade": "R$/US$ (venda)",
+      "fonte": "BCB PTAX (fechamento)",
+      "erro": null
+    },
+    {
+      "indicador": "acucar",
+      "valor": 139.2,
+      "data": "21/12/2026",
+      "periodo": "21/12/2026",
+      "valor_anterior": 139.78,
+      "data_anterior": "18/12/2026",
+      "variacao": -0.58,
+      "variacao_pct": -0.4149,
+      "unidade": "R$/saca 50kg",
+      "fonte": "CEPEA/ESALQ - Açúcar Cristal Branco SP",
+      "erro": null
+    },
+    {
+      "indicador": "etanol",
+      "valor": 3.0622,
+      "data": "18/12/2026",
+      "periodo": "14 - 18/12/2026",
+      "valor_anterior": 2.9873,
+      "data_anterior": "11/12/2026",
+      "variacao": 0.0749,
+      "variacao_pct": 2.5073,
+      "unidade": "R$/litro",
+      "fonte": "CEPEA/ESALQ - Etanol Hidratado Combustível SP (semanal)",
+      "erro": null
+    },
+    {
+      "indicador": "igpm",
+      "valor": 1.24,
+      "data": "01/11/2026",
+      "periodo": "11/2026",
+      "valor_anterior": 1.47,
+      "data_anterior": "01/10/2026",
+      "variacao": -0.23,
+      "variacao_pct": null,
+      "unidade": "% no mês",
+      "fonte": "FGV via BCB SGS 189 (IGP-M)",
+      "erro": null
+    },
+    {
+      "indicador": "igpm_12m",
+      "valor": 6.2646,
+      "data": "01/11/2026",
+      "periodo": "11/2026",
+      "valor_anterior": 5.2465,
+      "data_anterior": "01/10/2026",
+      "variacao": 1.0181,
+      "variacao_pct": null,
+      "unidade": "% em 12 meses",
+      "fonte": "FGV via BCB SGS 189 (IGP-M acumulado)",
+      "erro": null
+    }
+  ]
+}
