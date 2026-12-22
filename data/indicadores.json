@@ -1,15 +1,15 @@
 {
-  "atualizado_em": "22/12/2026 10:13:26",
+  "atualizado_em": "22/12/2026 18:38:49",
   "indicadores": [
     {
       "indicador": "ptax",
-      "valor": 5.6759,
-      "data": "21/12/2026",
-      "periodo": "21/12/2026",
-      "valor_anterior": 5.6807,
-      "data_anterior": "18/12/2026",
-      "variacao": -0.0048,
-      "variacao_pct": -0.0845,
+      "valor": 5.6635,
+      "data": "22/12/2026",
+      "periodo": "22/12/2026",
+      "valor_anterior": 5.6759,
+      "data_anterior": "21/12/2026",
+      "variacao": -0.0124,
+      "variacao_pct": -0.2185,
       "unidade": "R$/US$ (venda)",
       "fonte": "BCB PTAX (fechamento)",
       "erro": null
