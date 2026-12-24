@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "23/12/2026 18:28:09",
+  "atualizado_em": "23/12/2026 21:00:58",
   "indicadores": [
     {
       "indicador": "ptax",
@@ -16,26 +16,26 @@
     },
     {
       "indicador": "acucar",
-      "valor": 139.18,
-      "data": "22/12/2026",
-      "periodo": "22/12/2026",
-      "valor_anterior": 139.2,
-      "data_anterior": "21/12/2026",
-      "variacao": -0.02,
-      "variacao_pct": -0.0144,
+      "valor": 139.59,
+      "data": "23/12/2026",
+      "periodo": "23/12/2026",
+      "valor_anterior": 139.18,
+      "data_anterior": "22/12/2026",
+      "variacao": 0.41,
+      "variacao_pct": 0.2946,
       "unidade": "R$/saca 50kg",
       "fonte": "CEPEA/ESALQ - Açúcar Cristal Branco SP",
       "erro": null
     },
     {
       "indicador": "etanol",
-      "valor": 3.0622,
-      "data": "18/12/2026",
-      "periodo": "14 - 18/12/2026",
-      "valor_anterior": 2.9873,
-      "data_anterior": "11/12/2026",
-      "variacao": 0.0749,
-      "variacao_pct": 2.5073,
+      "valor": 3.1175,
+      "data": "23/12/2026",
+      "periodo": "21 - 23/12/2026",
+      "valor_anterior": 3.0622,
+      "data_anterior": "18/12/2026",
+      "variacao": 0.0553,
+      "variacao_pct": 1.8059,
       "unidade": "R$/litro",
       "fonte": "CEPEA/ESALQ - Etanol Hidratado Combustível SP (semanal)",
       "erro": null
